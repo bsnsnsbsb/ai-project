@@ -1,0 +1,360 @@
+{
+  "task_id": "video_20260401_174153",
+  "agent": "editor",
+  "timestamp": "2026-04-01T17:52:00.730929",
+  "status": "completed",
+  "video_type": "解说类",
+  "platform": "抖音",
+  "platform_spec": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "max_duration": 300,
+    "format": "MP4",
+    "max_size": "500MB",
+    "fps": 30
+  },
+  "video_plan": {
+    "task_id": "video_20260401_174153",
+    "title": "蚊子吸了哥斯拉的血变异",
+    "video_type": "解说类",
+    "platform": "抖音",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "estimated_duration": "126-141秒",
+    "format": "MP4",
+    "fps": 30,
+    "elements": [
+      "背景音乐",
+      "字幕",
+      "转场特效",
+      "封面图",
+      "配音"
+    ],
+    "difficulty": "简单",
+    "estimated_edit_time": "22-32分钟",
+    "output_path": "videos/video_20260401_174153/output.mp4"
+  },
+  "storyboard": [
+    {
+      "scene_number": 0,
+      "start_time": 0,
+      "end_time": 3,
+      "duration": 3,
+      "narration": "",
+      "visual_suggestion": "标题动画/封面展示",
+      "elements": [
+        "标题动画",
+        "背景音乐淡入"
+      ],
+      "notes": "开场钩子，吸引注意力"
+    },
+    {
+      "scene_number": 1,
+      "start_time": 3,
+      "end_time": 14,
+      "duration": 11,
+      "narration": "（画面：漆黑的夜，远处核辐射区闪烁着诡异的绿光，低沉的怪兽嘶吼声）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 2,
+      "start_time": 14,
+      "end_time": 22,
+      "duration": 8,
+      "narration": "（旁白，压低声音）：你见过比直升机还大的蚊子吗？",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "疑问特效/问号动画",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 3,
+      "start_time": 22,
+      "end_time": 40,
+      "duration": 18,
+      "narration": "（画面：一只巨大的刺吸式口器，像钢筋一样刺破厚重的鳞甲，特写：墨绿色的血液被吸入蚊子体内，蚊子复眼瞬间闪烁红光）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 4,
+      "start_time": 40,
+      "end_time": 56,
+      "duration": 16,
+      "narration": "（旁白）：那天，它不知死活地停在了哥斯拉的背上。本以为只是一顿饱餐，却没想到……那是地狱的单程票。",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 5,
+      "start_time": 56,
+      "end_time": 64,
+      "duration": 8,
+      "narration": "（音效：骨骼爆裂声，高频刺耳的振翅声放大100倍）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 6,
+      "start_time": 64,
+      "end_time": 87,
+      "duration": 23,
+      "narration": "（画面：蚊子身体极速膨胀，表皮裂开又愈合，长出金属般的倒刺。哥斯拉愤怒地咆哮，原子吐息喷涌而出，但这只变异巨蚊竟以肉眼不可见的速度闪避！）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 7,
+      "start_time": 87,
+      "end_time": 102,
+      "duration": 15,
+      "narration": "（旁白）：核辐射没有杀死它，反而改写了它的基因。它的体型瞬间突破百米，口器能轻易刺穿摩天大楼。",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 8,
+      "start_time": 102,
+      "end_time": 113,
+      "duration": 11,
+      "narration": "（画面：巨蚊悬停在城市上空，巨大的阴影笼罩街道，人们惊恐尖叫奔跑）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 9,
+      "start_time": 113,
+      "end_time": 122,
+      "duration": 9,
+      "narration": "（旁白）：现在，它不再满足于动物的血。它俯冲向了城市……",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 11,
+      "start_time": 122,
+      "end_time": 127,
+      "duration": 5,
+      "narration": "记得点赞关注哦！",
+      "visual_suggestion": "引导动画/二维码",
+      "elements": [
+        "结尾动画",
+        "引导关注",
+        "背景音乐淡出"
+      ],
+      "notes": "行动号召"
+    }
+  ],
+  "materials": [
+    {
+      "type": "视频素材",
+      "description": "主画面素材",
+      "source": "素材库/实拍/AI生成",
+      "status": "待准备",
+      "priority": "高"
+    },
+    {
+      "type": "背景音乐",
+      "description": "符合视频风格的BGM",
+      "source": "音乐库",
+      "status": "待选择",
+      "priority": "高"
+    },
+    {
+      "type": "字幕文件",
+      "description": "SRT字幕文件",
+      "source": "根据文案生成",
+      "status": "待制作",
+      "priority": "高"
+    },
+    {
+      "type": "封面图",
+      "description": "9:16比例封面",
+      "source": "设计制作",
+      "status": "待设计",
+      "priority": "高"
+    },
+    {
+      "type": "标题动画",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡入",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "转场特效",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "疑问特效/问号动画",
+      "description": "场景2使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "结尾动画",
+      "description": "场景11使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导关注",
+      "description": "场景11使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡出",
+      "description": "场景11使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    }
+  ],
+  "ai_video": {
+    "status": "configured",
+    "message": "视频项目已配置，等待生成",
+    "prompt": "视频类型：解说类\n标题：蚊子吸了哥斯拉的血变异\n风格要求：新闻播报风格，专业背景，简洁画面\n平台：抖音\n内容概述：（画面：漆黑的夜，远处核辐射区闪烁着诡异的绿光，低沉的怪兽嘶吼声）\n\n（旁白，压低声音）：你见过比直升机还大的蚊子吗？\n\n（画面：一只巨大的刺吸式口器，像钢筋一样刺破厚重的鳞甲，特写：墨绿色的血液被吸入蚊子体内，蚊子复眼瞬间闪烁红光）\n\n（旁白）：那天，它不知死活地停在了哥斯拉的背上。本以为只是一顿饱餐，却没想到……那是地狱的单程票。\n\n（音效：骨骼爆裂声，高频刺耳的振翅声放大100倍）\n\n（画面...",
+    "output_dir": "D:\\openclaw\\shortvideo-system\\videos\\video_20260401_174153",
+    "config_file": "D:\\openclaw\\shortvideo-system\\videos\\video_20260401_174153\\project.json",
+    "estimated_time": "38分钟",
+    "video_generation": {
+      "success": false,
+      "error": "视频生成超时",
+      "task_id": "cgt-20260401174154-2qqxc",
+      "hint": "请稍后在任务列表中查看结果"
+    },
+    "duration": 10,
+    "provider_options": [
+      {
+        "name": "豆包视频",
+        "description": "火山引擎AI视频生成，支持中文",
+        "pricing": "按秒计费",
+        "setup": "设置 DOUBAO_VIDEO_API_KEY"
+      },
+      {
+        "name": "MiniMax",
+        "description": "国产AI视频生成，支持中文提示词",
+        "pricing": "按秒计费",
+        "setup": "设置 MINIMAX_API_KEY"
+      },
+      {
+        "name": "可灵",
+        "description": "快手旗下，效果优秀",
+        "pricing": "按次计费",
+        "setup": "设置 KLING_API_KEY"
+      },
+      {
+        "name": "Runway",
+        "description": "国际顶级AI视频生成",
+        "pricing": "按秒计费",
+        "setup": "设置 RUNWAY_API_KEY"
+      }
+    ]
+  },
+  "publish_config": {
+    "platform": "抖音",
+    "title": "蚊子吸了哥斯拉的血变异",
+    "description": "（画面：漆黑的夜，远处核辐射区闪烁着诡异的绿光，低沉的怪兽嘶吼声）\n\n（旁白，压低声音）：你见过比直升机还大的蚊子吗？\n\n（画面：一只巨大的刺吸式口器，像钢筋一样刺破厚重的鳞甲，特写：墨绿色的血液被吸入蚊子体内，蚊子复眼瞬间闪烁红光）\n\n（旁白）：那天，它不知死活地停在了哥斯拉的背上。本以为只是一顿饱餐，却没想到……那是地狱的单程票。\n\n（音效：骨骼爆裂声，高频刺耳的振翅声放大100倍）\n\n（画面",
+    "hashtags": [],
+    "best_publish_times": [
+      "12:00-13:00",
+      "18:00-20:00",
+      "22:00-23:00"
+    ],
+    "checklist": [
+      {
+        "item": "检查视频清晰度",
+        "done": false
+      },
+      {
+        "item": "确认字幕无误",
+        "done": false
+      },
+      {
+        "item": "添加话题标签",
+        "done": false
+      },
+      {
+        "item": "设置封面图",
+        "done": false
+      },
+      {
+        "item": "填写视频描述",
+        "done": false
+      },
+      {
+        "item": "选择发布时间",
+        "done": false
+      },
+      {
+        "item": "设置互动引导",
+        "done": false
+      }
+    ],
+    "interactions": {
+      "enable_comment": true,
+      "enable_danmu": false,
+      "enable_share": true,
+      "auto_reply": "感谢观看，更多内容请关注！"
+    }
+  }
+}

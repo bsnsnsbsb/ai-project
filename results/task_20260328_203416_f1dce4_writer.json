@@ -1,0 +1,127 @@
+{
+  "task_id": "task_20260328_203416_f1dce4",
+  "agent": "writer",
+  "timestamp": "2026-03-28T20:34:19.452388",
+  "status": "completed",
+  "hotspot": null,
+  "platform": "抖音",
+  "style": "轻松幽默",
+  "titles": [
+    {
+      "style": "疑问式",
+      "content": "为什么为 AI技术最新突破 制作一个 抖音 短？真相是什么？",
+      "char_count": 30,
+      "score": 80,
+      "highlight": "推荐"
+    },
+    {
+      "style": "热点式",
+      "content": "为什么为 AI技术最新突破 制作一个 抖音 短突然火了？",
+      "char_count": 28,
+      "score": 80,
+      "highlight": "推荐"
+    },
+    {
+      "style": "热点式",
+      "content": "为 AI技术最新突破 制作一个 抖音 短刷屏，我来解读",
+      "char_count": 27,
+      "score": 72,
+      "highlight": ""
+    },
+    {
+      "style": "数字式",
+      "content": "关于为 AI技术最新突破 制作一个 抖音 短，这3点你...",
+      "char_count": 30,
+      "score": 70,
+      "highlight": ""
+    },
+    {
+      "style": "数字式",
+      "content": "为 AI技术最新突破 制作一个 抖音 短的5个秘诀，第...",
+      "char_count": 30,
+      "score": 70,
+      "highlight": ""
+    },
+    {
+      "style": "数字式",
+      "content": "3分钟了解为 AI技术最新突破 制作一个 抖音 短",
+      "char_count": 25,
+      "score": 70,
+      "highlight": ""
+    }
+  ],
+  "scripts": [
+    {
+      "type": "快节奏解说",
+      "description": "节奏快，信息密度高，适合干货分享",
+      "structure": [
+        "钩子开头",
+        "核心内容",
+        "总结升华",
+        "互动引导"
+      ],
+      "content": "今天给大家分享一个超实用的技巧！\n\n这个方法我已经用了很久，效果真的很好。\n\n觉得有用的话记得点赞收藏哦！",
+      "word_count": 53,
+      "estimated_duration": "17-32秒",
+      "suitable_for": [
+        "抖音",
+        "快手",
+        "微博"
+      ]
+    },
+    {
+      "type": "故事叙述",
+      "description": "故事化表达，情感共鸣强",
+      "structure": [
+        "场景引入",
+        "冲突展示",
+        "解决方案",
+        "情感升华"
+      ],
+      "content": "今天给大家分享一个超实用的技巧！\n\n这个方法我已经用了很久，效果真的很好。\n\n觉得有用的话记得点赞收藏哦！",
+      "word_count": 53,
+      "estimated_duration": "17-32秒",
+      "suitable_for": [
+        "抖音",
+        "快手",
+        "B站",
+        "小红书"
+      ]
+    },
+    {
+      "type": "互动话题",
+      "description": "引导观众参与，评论区活跃",
+      "structure": [
+        "话题引入",
+        "观点阐述",
+        "互动提问",
+        "号召行动"
+      ],
+      "content": "今天给大家分享一个超实用的技巧！\n\n这个方法我已经用了很久，效果真的很好。\n\n觉得有用的话记得点赞收藏哦！",
+      "word_count": 53,
+      "estimated_duration": "17-32秒",
+      "suitable_for": [
+        "抖音",
+        "快手",
+        "小红书",
+        "微博"
+      ]
+    }
+  ],
+  "hashtags": [
+    "#热门",
+    "#推荐",
+    "#热门"
+  ],
+  "cover_text": {
+    "main_text": "",
+    "sub_text": "点击查看详情",
+    "tag": "热门推荐"
+  },
+  "recommendation": {
+    "title": "为什么为 AI技术最新突破 制作一个 抖音 短？真相是什么？",
+    "script_type": "快节奏解说",
+    "estimated_duration": "17-32秒",
+    "reason": "标题采用疑问式风格，评分80分；脚本采用快节奏解说风格"
+  }
+}

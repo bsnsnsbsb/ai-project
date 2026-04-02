@@ -1,0 +1,23 @@
+flask>=2.3.0
+flask-socketio>=5.3.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+apscheduler>=3.10.0
+pydantic>=2.0.0
+jinja2>=3.1.0
+
+# Database
+flask-sqlalchemy>=3.0.0
+
+# API & HTTP
+aiohttp>=3.9.0
+httpx>=0.25.0
+
+# AI
+openai>=1.0.0
+
+# Data
+pandas>=2.0.0
+
+# Frontend helpers
+flask-cors>=4.0.0

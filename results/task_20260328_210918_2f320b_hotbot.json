@@ -1,0 +1,22 @@
+{
+  "task_id": "task_20260328_210918_2f320b",
+  "agent": "hotbot",
+  "timestamp": "2026-03-28T21:09:19.147367",
+  "status": "completed",
+  "summary": {
+    "total_fetched": 0,
+    "after_filter": 0,
+    "returned": 0
+  },
+  "platforms": [
+    "抖音"
+  ],
+  "keywords": [],
+  "hotspots": [],
+  "trend_analysis": {
+    "summary": "暂无数据",
+    "trending_categories": [],
+    "platforms": []
+  },
+  "recommendations": []
+}

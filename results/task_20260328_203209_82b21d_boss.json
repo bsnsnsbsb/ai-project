@@ -1,0 +1,66 @@
+{
+  "task_id": "task_20260328_203209_82b21d",
+  "timestamp": "2026-03-28T20:32:09.179189",
+  "status": "completed",
+  "agents_executed": [
+    "editor"
+  ],
+  "results": {
+    "video": {
+      "video_type": "解说类",
+      "platform": "抖音",
+      "estimated_duration": "15-30秒",
+      "scene_count": 3,
+      "materials_count": 11,
+      "publish_config": {
+        "platform": "抖音",
+        "title": "为 AI?????? 制作一个 ?? 短视频，风格：????",
+        "description": "为 AI?????? 制作一个 ?? 短视频，风格：????",
+        "hashtags": [],
+        "best_publish_times": [
+          "12:00-13:00",
+          "18:00-20:00",
+          "22:00-23:00"
+        ],
+        "checklist": [
+          {
+            "item": "检查视频清晰度",
+            "done": false
+          },
+          {
+            "item": "确认字幕无误",
+            "done": false
+          },
+          {
+            "item": "添加话题标签",
+            "done": false
+          },
+          {
+            "item": "设置封面图",
+            "done": false
+          },
+          {
+            "item": "填写视频描述",
+            "done": false
+          },
+          {
+            "item": "选择发布时间",
+            "done": false
+          },
+          {
+            "item": "设置互动引导",
+            "done": false
+          }
+        ],
+        "interactions": {
+          "enable_comment": true,
+          "enable_danmu": false,
+          "enable_share": true,
+          "auto_reply": "感谢观看，更多内容请关注！"
+        }
+      },
+      "output_path": "videos/task_20260328_203209_82b21d/output.mp4"
+    }
+  },
+  "report": "==================================================\n【任务执行报告】\n任务ID: task_20260328_203209_82b21d\n执行时间: 2026-03-28T20:32:09.179189\n执行状态: completed\n\n【视频方案】类型: 解说类, 平台: 抖音\n预估时长: 15-30秒\n分镜数: 3, 素材数: 11\n\n==================================================\n任务执行完毕，可以开始发布视频！"
+}

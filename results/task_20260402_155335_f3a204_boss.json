@@ -1,0 +1,79 @@
+{
+  "task_id": "task_20260402_155335_f3a204",
+  "timestamp": "2026-04-02T15:53:35.390687",
+  "status": "completed",
+  "agents_executed": [
+    "writer",
+    "editor"
+  ],
+  "results": {
+    "content": {
+      "recommended_title": "关于狗打牛，这3点你必须知道",
+      "recommended_script_type": "快节奏解说",
+      "titles_count": 6,
+      "scripts_count": 3,
+      "best_script": "【请在 .env 中配置 AI_PROVIDER 和对应的 API Key 以生成真实内容】",
+      "hashtags": [
+        "#热门",
+        "#推荐",
+        "#热门"
+      ]
+    },
+    "video": {
+      "video_type": "解说类",
+      "platform": "抖音",
+      "estimated_duration": "15-30秒",
+      "scene_count": 3,
+      "materials_count": 10,
+      "publish_config": {
+        "platform": "抖音",
+        "title": "关于狗打牛，这3点你必须知道",
+        "description": "【请在 .env 中配置 AI_PROVIDER 和对应的 API Key 以生成真实内容】",
+        "hashtags": [],
+        "best_publish_times": [
+          "12:00-13:00",
+          "18:00-20:00",
+          "22:00-23:00"
+        ],
+        "checklist": [
+          {
+            "item": "检查视频清晰度",
+            "done": false
+          },
+          {
+            "item": "确认字幕无误",
+            "done": false
+          },
+          {
+            "item": "添加话题标签",
+            "done": false
+          },
+          {
+            "item": "设置封面图",
+            "done": false
+          },
+          {
+            "item": "填写视频描述",
+            "done": false
+          },
+          {
+            "item": "选择发布时间",
+            "done": false
+          },
+          {
+            "item": "设置互动引导",
+            "done": false
+          }
+        ],
+        "interactions": {
+          "enable_comment": true,
+          "enable_danmu": false,
+          "enable_share": true,
+          "auto_reply": "感谢观看，更多内容请关注！"
+        }
+      },
+      "output_path": "videos/task_20260402_155335_f3a204/output.mp4"
+    }
+  },
+  "report": "==================================================\n【任务执行报告】\n任务ID: task_20260402_155335_f3a204\n执行时间: 2026-04-02T15:53:35.390687\n执行状态: completed\n\n【文案创作】生成 6 个标题, 3 个脚本\n推荐标题: 关于狗打牛，这3点你必须知道\n推荐脚本类型: 快节奏解说\n\n【视频方案】类型: 解说类, 平台: 抖音\n预估时长: 15-30秒\n分镜数: 3, 素材数: 10\n\n==================================================\n任务执行完毕，可以开始发布视频！"
+}

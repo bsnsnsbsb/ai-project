@@ -1,0 +1,22 @@
+{
+  "task_id": "task_20260328_203851_a44a8f",
+  "agent": "hotbot",
+  "timestamp": "2026-03-28T20:38:51.221681",
+  "status": "completed",
+  "summary": {
+    "total_fetched": 0,
+    "after_filter": 0,
+    "returned": 0
+  },
+  "platforms": [
+    "快手"
+  ],
+  "keywords": [],
+  "hotspots": [],
+  "trend_analysis": {
+    "summary": "暂无数据",
+    "trending_categories": [],
+    "platforms": []
+  },
+  "recommendations": []
+}

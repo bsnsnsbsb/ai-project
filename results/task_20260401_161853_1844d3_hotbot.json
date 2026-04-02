@@ -1,0 +1,155 @@
+{
+  "task_id": "task_20260401_161853_1844d3",
+  "agent": "hotbot",
+  "timestamp": "2026-04-01T16:18:53.359234",
+  "status": "completed",
+  "summary": {
+    "total_fetched": 5,
+    "after_filter": 5,
+    "returned": 5
+  },
+  "platforms": [
+    "抖音"
+  ],
+  "keywords": [],
+  "hotspots": [
+    {
+      "title": "达美航空客机发动机爆炸",
+      "hot_value": 8888888,
+      "rank": 1,
+      "trend": "stable",
+      "platform": "抖音",
+      "url": "https://s.weibo.com/weibo?q=达美航空客机发动机爆炸",
+      "fetched_at": "2026-04-01T16:18:53.359234",
+      "category": "综合",
+      "potential_score": 98.9
+    },
+    {
+      "title": "牛奶价格大降价",
+      "hot_value": 7777777,
+      "rank": 2,
+      "trend": "stable",
+      "platform": "抖音",
+      "url": "https://s.weibo.com/weibo?q=牛奶价格大降价",
+      "fetched_at": "2026-04-01T16:18:53.359234",
+      "category": "综合",
+      "potential_score": 87.8
+    },
+    {
+      "title": "高三男孩喀纳斯湖失踪",
+      "hot_value": 6666666,
+      "rank": 3,
+      "trend": "stable",
+      "platform": "抖音",
+      "url": "https://s.weibo.com/weibo?q=高三男孩喀纳斯湖失踪",
+      "fetched_at": "2026-04-01T16:18:53.359234",
+      "category": "综合",
+      "potential_score": 76.7
+    },
+    {
+      "title": "单依纯演唱会翻唱风波",
+      "hot_value": 5555555,
+      "rank": 4,
+      "trend": "stable",
+      "platform": "抖音",
+      "url": "https://s.weibo.com/weibo?q=单依纯演唱会翻唱风波",
+      "fetched_at": "2026-04-01T16:18:53.359234",
+      "category": "综合",
+      "potential_score": 65.6
+    },
+    {
+      "title": "现实版飞驰人生上演",
+      "hot_value": 4444444,
+      "rank": 5,
+      "trend": "stable",
+      "platform": "抖音",
+      "url": "https://s.weibo.com/weibo?q=现实版飞驰人生上演",
+      "fetched_at": "2026-04-01T16:18:53.359234",
+      "category": "综合",
+      "potential_score": 54.4
+    }
+  ],
+  "trend_analysis": {
+    "summary": "共 5 个热点，0 个上升趋势",
+    "trending_categories": [
+      {
+        "category": "综合",
+        "count": 5
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "抖音",
+        "count": 5
+      }
+    ],
+    "trend_distribution": {
+      "rising": 0,
+      "hot": 0,
+      "stable": 5,
+      "new": 0
+    }
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "title": "达美航空客机发动机爆炸",
+      "platform": "抖音",
+      "category": "综合",
+      "potential_score": 98.9,
+      "hot_value": 8888888,
+      "trend": "stable",
+      "reason": "综合评分优秀",
+      "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+      "url": "https://s.weibo.com/weibo?q=达美航空客机发动机爆炸"
+    },
+    {
+      "rank": 2,
+      "title": "牛奶价格大降价",
+      "platform": "抖音",
+      "category": "综合",
+      "potential_score": 87.8,
+      "hot_value": 7777777,
+      "trend": "stable",
+      "reason": "综合评分优秀",
+      "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+      "url": "https://s.weibo.com/weibo?q=牛奶价格大降价"
+    },
+    {
+      "rank": 3,
+      "title": "高三男孩喀纳斯湖失踪",
+      "platform": "抖音",
+      "category": "综合",
+      "potential_score": 76.7,
+      "hot_value": 6666666,
+      "trend": "stable",
+      "reason": "综合评分良好",
+      "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+      "url": "https://s.weibo.com/weibo?q=高三男孩喀纳斯湖失踪"
+    },
+    {
+      "rank": 4,
+      "title": "单依纯演唱会翻唱风波",
+      "platform": "抖音",
+      "category": "综合",
+      "potential_score": 65.6,
+      "hot_value": 5555555,
+      "trend": "stable",
+      "reason": "综合评分良好",
+      "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+      "url": "https://s.weibo.com/weibo?q=单依纯演唱会翻唱风波"
+    },
+    {
+      "rank": 5,
+      "title": "现实版飞驰人生上演",
+      "platform": "抖音",
+      "category": "综合",
+      "potential_score": 54.4,
+      "hot_value": 4444444,
+      "trend": "stable",
+      "reason": "适合创作",
+      "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+      "url": "https://s.weibo.com/weibo?q=现实版飞驰人生上演"
+    }
+  ]
+}

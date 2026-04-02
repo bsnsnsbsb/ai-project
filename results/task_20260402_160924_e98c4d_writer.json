@@ -1,0 +1,129 @@
+{
+  "task_id": "task_20260402_160924_e98c4d",
+  "agent": "writer",
+  "timestamp": "2026-04-02T16:09:24.935321",
+  "status": "completed",
+  "hotspot": {
+    "title": "帮我生成一个猫打恐龙的视频"
+  },
+  "platform": "抖音",
+  "style": "轻松幽默",
+  "titles": [
+    {
+      "style": "热点式",
+      "content": "为什么帮我生成一个猫打恐龙的视频突然火了？",
+      "char_count": 21,
+      "score": 90,
+      "highlight": "推荐"
+    },
+    {
+      "style": "数字式",
+      "content": "关于帮我生成一个猫打恐龙的视频，这3点你必须知道",
+      "char_count": 24,
+      "score": 82,
+      "highlight": "推荐"
+    },
+    {
+      "style": "热点式",
+      "content": "帮我生成一个猫打恐龙的视频刷屏，我来解读",
+      "char_count": 20,
+      "score": 82,
+      "highlight": "推荐"
+    },
+    {
+      "style": "疑问式",
+      "content": "为什么帮我生成一个猫打恐龙的视频？真相是什么？",
+      "char_count": 23,
+      "score": 80,
+      "highlight": "推荐"
+    },
+    {
+      "style": "数字式",
+      "content": "3分钟了解帮我生成一个猫打恐龙的视频",
+      "char_count": 18,
+      "score": 80,
+      "highlight": "推荐"
+    },
+    {
+      "style": "疑问式",
+      "content": "帮我生成一个猫打恐龙的视频？你真的了解吗？",
+      "char_count": 21,
+      "score": 78,
+      "highlight": ""
+    }
+  ],
+  "scripts": [
+    {
+      "type": "快节奏解说",
+      "description": "节奏快，信息密度高，适合干货分享",
+      "structure": [
+        "钩子开头",
+        "核心内容",
+        "总结升华",
+        "互动引导"
+      ],
+      "content": "【请在 .env 中配置 AI_PROVIDER 和对应的 API Key 以生成真实内容】",
+      "word_count": 46,
+      "estimated_duration": "15-30秒",
+      "suitable_for": [
+        "抖音",
+        "快手",
+        "微博"
+      ]
+    },
+    {
+      "type": "故事叙述",
+      "description": "故事化表达，情感共鸣强",
+      "structure": [
+        "场景引入",
+        "冲突展示",
+        "解决方案",
+        "情感升华"
+      ],
+      "content": "【请在 .env 中配置 AI_PROVIDER 和对应的 API Key 以生成真实内容】",
+      "word_count": 46,
+      "estimated_duration": "15-30秒",
+      "suitable_for": [
+        "抖音",
+        "快手",
+        "B站",
+        "小红书"
+      ]
+    },
+    {
+      "type": "互动话题",
+      "description": "引导观众参与，评论区活跃",
+      "structure": [
+        "话题引入",
+        "观点阐述",
+        "互动提问",
+        "号召行动"
+      ],
+      "content": "【请在 .env 中配置 AI_PROVIDER 和对应的 API Key 以生成真实内容】",
+      "word_count": 46,
+      "estimated_duration": "15-30秒",
+      "suitable_for": [
+        "抖音",
+        "快手",
+        "小红书",
+        "微博"
+      ]
+    }
+  ],
+  "hashtags": [
+    "#热门",
+    "#推荐",
+    "#热门"
+  ],
+  "cover_text": {
+    "main_text": "帮我生成一个猫打恐龙的视频",
+    "sub_text": "点击查看详情",
+    "tag": "热门推荐"
+  },
+  "recommendation": {
+    "title": "为什么帮我生成一个猫打恐龙的视频突然火了？",
+    "script_type": "快节奏解说",
+    "estimated_duration": "15-30秒",
+    "reason": "标题采用热点式风格，评分90分；脚本采用快节奏解说风格"
+  }
+}

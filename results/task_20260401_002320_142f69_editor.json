@@ -1,0 +1,298 @@
+{
+  "task_id": "task_20260401_002320_142f69",
+  "agent": "editor",
+  "timestamp": "2026-04-01T00:23:48.248305",
+  "status": "completed",
+  "video_type": "解说类",
+  "platform": "抖音",
+  "platform_spec": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "max_duration": 300,
+    "format": "MP4",
+    "max_size": "500MB",
+    "fps": 30
+  },
+  "video_plan": {
+    "task_id": "task_20260401_002320_142f69",
+    "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+    "video_type": "解说类",
+    "platform": "抖音",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "estimated_duration": "105-120秒",
+    "format": "MP4",
+    "fps": 30,
+    "elements": [
+      "背景音乐",
+      "字幕",
+      "转场特效",
+      "封面图",
+      "配音"
+    ],
+    "difficulty": "简单",
+    "estimated_edit_time": "20-30分钟",
+    "output_path": "videos/task_20260401_002320_142f69/output.mp4"
+  },
+  "storyboard": [
+    {
+      "scene_number": 0,
+      "start_time": 0,
+      "end_time": 3,
+      "duration": 3,
+      "narration": "",
+      "visual_suggestion": "标题动画/封面展示",
+      "elements": [
+        "标题动画",
+        "背景音乐淡入"
+      ],
+      "notes": "开场钩子，吸引注意力"
+    },
+    {
+      "scene_number": 1,
+      "start_time": 3,
+      "end_time": 23,
+      "duration": 20,
+      "narration": "【画面：新闻画面或飞机引擎冒烟素材 + 惊讶表情包】\n家人们，谁懂啊！本来想坐个达美航空去潇洒，结果差点直接“原地飞升”！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 2,
+      "start_time": 23,
+      "end_time": 45,
+      "duration": 22,
+      "narration": "【画面：切换博主怼脸镜头，摊手】\n这发动机一炸，不知道的还以为航空公司搞促销，送了一场“空中烟花秀”呢！这特效，好莱坞看了都得直呼内行。",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 3,
+      "start_time": 45,
+      "end_time": 71,
+      "duration": 26,
+      "narration": "【画面：模拟乘客惊慌又无奈的表情，或者飞机滑行素材】\n乘客们也是心态好，本来是“空中飞人”，差点变成“空中超人”。我就想问问，这算不算是一次性体验了双倍推力？",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "疑问特效/问号动画",
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 4,
+      "start_time": 71,
+      "end_time": 95,
+      "duration": 24,
+      "narration": "【画面：博主无奈摇头】\n以后坐飞机看来得带个降落伞当伴手礼了。虽然达美这“爆发力”挺足，但咱还是希望能稳稳当当落地，毕竟咱是去旅游，不是去取经啊！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 5,
+      "start_time": 95,
+      "end_time": 104,
+      "duration": 9,
+      "narration": "【画面：结尾搞怪表情】\n这运气，赶紧去买张彩票压压惊！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 7,
+      "start_time": 104,
+      "end_time": 109,
+      "duration": 5,
+      "narration": "记得点赞关注哦！",
+      "visual_suggestion": "引导动画/二维码",
+      "elements": [
+        "结尾动画",
+        "引导关注",
+        "背景音乐淡出"
+      ],
+      "notes": "行动号召"
+    }
+  ],
+  "materials": [
+    {
+      "type": "视频素材",
+      "description": "主画面素材",
+      "source": "素材库/实拍/AI生成",
+      "status": "待准备",
+      "priority": "高"
+    },
+    {
+      "type": "背景音乐",
+      "description": "符合视频风格的BGM",
+      "source": "音乐库",
+      "status": "待选择",
+      "priority": "高"
+    },
+    {
+      "type": "字幕文件",
+      "description": "SRT字幕文件",
+      "source": "根据文案生成",
+      "status": "待制作",
+      "priority": "高"
+    },
+    {
+      "type": "封面图",
+      "description": "9:16比例封面",
+      "source": "设计制作",
+      "status": "待设计",
+      "priority": "高"
+    },
+    {
+      "type": "标题动画",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡入",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "转场特效",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "疑问特效/问号动画",
+      "description": "场景3使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "结尾动画",
+      "description": "场景7使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导关注",
+      "description": "场景7使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡出",
+      "description": "场景7使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    }
+  ],
+  "ai_video": {
+    "status": "configured",
+    "message": "视频项目已配置，等待生成",
+    "prompt": "视频类型：解说类\n标题：为什么达美航空客机发动机爆炸？真相是什么？\n风格要求：新闻播报风格，专业背景，简洁画面\n平台：抖音\n内容概述：【画面：新闻画面或飞机引擎冒烟素材 + 惊讶表情包】\n家人们，谁懂啊！本来想坐个达美航空去潇洒，结果差点直接“原地飞升”！\n\n【画面：切换博主怼脸镜头，摊手】\n这发动机一炸，不知道的还以为航空公司搞促销，送了一场“空中烟花秀”呢！这特效，好莱坞看了都得直呼内行。\n\n【画面：模拟乘客惊慌又无奈的表情，或者飞机滑行素材】\n乘客们也是心态好，本来是“空中飞人”，差点变成“空中超人”。我就想问问，这算不算...",
+    "output_dir": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_002320_142f69",
+    "config_file": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_002320_142f69\\project.json",
+    "estimated_time": "31分钟",
+    "video_generation": null,
+    "provider_options": [
+      {
+        "name": "MiniMax",
+        "description": "国产AI视频生成，支持中文提示词",
+        "pricing": "按秒计费",
+        "setup": "设置 MINIMAX_API_KEY"
+      },
+      {
+        "name": "可灵",
+        "description": "快手旗下，效果优秀",
+        "pricing": "按次计费",
+        "setup": "设置 KLING_API_KEY"
+      },
+      {
+        "name": "Runway",
+        "description": "国际顶级AI视频生成",
+        "pricing": "按秒计费",
+        "setup": "设置 RUNWAY_API_KEY"
+      },
+      {
+        "name": "Pika",
+        "description": "快速生成，效果稳定",
+        "pricing": "按次计费",
+        "setup": "设置 PIKA_API_KEY"
+      }
+    ]
+  },
+  "publish_config": {
+    "platform": "抖音",
+    "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+    "description": "【画面：新闻画面或飞机引擎冒烟素材 + 惊讶表情包】\n家人们，谁懂啊！本来想坐个达美航空去潇洒，结果差点直接“原地飞升”！\n\n【画面：切换博主怼脸镜头，摊手】\n这发动机一炸，不知道的还以为航空公司搞促销，送了一场“空中烟花秀”呢！这特效，好莱坞看了都得直呼内行。\n\n【画面：模拟乘客惊慌又无奈的表情，或者飞机滑行素材】\n乘客们也是心态好，本来是“空中飞人”，差点变成“空中超人”。我就想问问，这算不算",
+    "hashtags": [],
+    "best_publish_times": [
+      "12:00-13:00",
+      "18:00-20:00",
+      "22:00-23:00"
+    ],
+    "checklist": [
+      {
+        "item": "检查视频清晰度",
+        "done": false
+      },
+      {
+        "item": "确认字幕无误",
+        "done": false
+      },
+      {
+        "item": "添加话题标签",
+        "done": false
+      },
+      {
+        "item": "设置封面图",
+        "done": false
+      },
+      {
+        "item": "填写视频描述",
+        "done": false
+      },
+      {
+        "item": "选择发布时间",
+        "done": false
+      },
+      {
+        "item": "设置互动引导",
+        "done": false
+      }
+    ],
+    "interactions": {
+      "enable_comment": true,
+      "enable_danmu": false,
+      "enable_share": true,
+      "auto_reply": "感谢观看，更多内容请关注！"
+    }
+  }
+}

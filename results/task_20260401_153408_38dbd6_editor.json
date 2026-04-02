@@ -1,0 +1,337 @@
+{
+  "task_id": "task_20260401_153408_38dbd6",
+  "agent": "editor",
+  "timestamp": "2026-04-01T15:34:39.514285",
+  "status": "completed",
+  "video_type": "解说类",
+  "platform": "抖音",
+  "platform_spec": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "max_duration": 300,
+    "format": "MP4",
+    "max_size": "500MB",
+    "fps": 30
+  },
+  "video_plan": {
+    "task_id": "task_20260401_153408_38dbd6",
+    "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+    "video_type": "解说类",
+    "platform": "抖音",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "estimated_duration": "165-180秒",
+    "format": "MP4",
+    "fps": 30,
+    "elements": [
+      "背景音乐",
+      "字幕",
+      "转场特效",
+      "封面图",
+      "配音"
+    ],
+    "difficulty": "简单",
+    "estimated_edit_time": "26-36分钟",
+    "output_path": "videos/task_20260401_153408_38dbd6/output.mp4"
+  },
+  "storyboard": [
+    {
+      "scene_number": 0,
+      "start_time": 0,
+      "end_time": 3,
+      "duration": 3,
+      "narration": "",
+      "visual_suggestion": "标题动画/封面展示",
+      "elements": [
+        "标题动画",
+        "背景音乐淡入"
+      ],
+      "notes": "开场钩子，吸引注意力"
+    },
+    {
+      "scene_number": 1,
+      "start_time": 3,
+      "end_time": 11,
+      "duration": 8,
+      "narration": "【画面：新闻片段/飞机引擎冒烟素材 + 惊讶表情包】",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 2,
+      "start_time": 11,
+      "end_time": 31,
+      "duration": 20,
+      "narration": "（语速轻快，带点调侃）\n哎哟喂，各位老铁，咱们平时坐飞机那是“冲上云霄”，达美航空这两天直接给整成了“速度与激情”现场版！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 3,
+      "start_time": 31,
+      "end_time": 64,
+      "duration": 33,
+      "narration": "【画面：展示引擎受损图片（如有），或用特效模拟“爆炸”画面】\n这达美航空的一架客机，刚起飞没多久，发动机就在空中给大家表演了个“原地开花”。轰的一声，不仅帽子飞了，连发动机外壳都直接“离家出走”了！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 4,
+      "start_time": 64,
+      "end_time": 93,
+      "duration": 29,
+      "narration": "【画面：切回博主怼脸镜头，一脸“这也可以？”的表情】\n我就想问问机长，当时是不是想给乘客们展示一下什么叫“敞篷跑车”的奢华体验？这可是几千万的座驾啊，说炸就炸，连个商量都没有！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕",
+        "疑问特效/问号动画"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 5,
+      "start_time": 93,
+      "end_time": 122,
+      "duration": 29,
+      "narration": "【画面：乘客惊慌素材或搞笑音频“阿巴阿巴”】\n乘客们估计都在想：我买的是机票，你给我整成彩票了是吧？这心跳加速的感觉，比坐过山车还刺激！万米高空看烟花，这待遇，一般人真享受不了。",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕",
+        "疑问特效/问号动画"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 6,
+      "start_time": 122,
+      "end_time": 147,
+      "duration": 25,
+      "narration": "【画面：博主摊手，无奈笑】\n最后还得是机组人员心理素质强，硬是把这个“空中炸弹”给平平安全降落了。不得不说，这技术，这剧本，好莱坞编剧看了都得直呼内行！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 7,
+      "start_time": 147,
+      "end_time": 161,
+      "duration": 14,
+      "narration": "【画面：结尾引导关注】\n以后坐飞机，是不是得先拜拜关二爷？关注我，带你看遍世间离谱事儿！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "引导动画",
+        "背景音乐",
+        "字幕",
+        "转场特效",
+        "疑问特效/问号动画"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 9,
+      "start_time": 161,
+      "end_time": 166,
+      "duration": 5,
+      "narration": "记得点赞关注哦！",
+      "visual_suggestion": "引导动画/二维码",
+      "elements": [
+        "结尾动画",
+        "引导关注",
+        "背景音乐淡出"
+      ],
+      "notes": "行动号召"
+    }
+  ],
+  "materials": [
+    {
+      "type": "视频素材",
+      "description": "主画面素材",
+      "source": "素材库/实拍/AI生成",
+      "status": "待准备",
+      "priority": "高"
+    },
+    {
+      "type": "背景音乐",
+      "description": "符合视频风格的BGM",
+      "source": "音乐库",
+      "status": "待选择",
+      "priority": "高"
+    },
+    {
+      "type": "字幕文件",
+      "description": "SRT字幕文件",
+      "source": "根据文案生成",
+      "status": "待制作",
+      "priority": "高"
+    },
+    {
+      "type": "封面图",
+      "description": "9:16比例封面",
+      "source": "设计制作",
+      "status": "待设计",
+      "priority": "高"
+    },
+    {
+      "type": "标题动画",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡入",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "转场特效",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "疑问特效/问号动画",
+      "description": "场景4使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导动画",
+      "description": "场景7使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "结尾动画",
+      "description": "场景9使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导关注",
+      "description": "场景9使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡出",
+      "description": "场景9使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    }
+  ],
+  "ai_video": {
+    "status": "configured",
+    "message": "视频项目已配置，等待生成",
+    "prompt": "视频类型：解说类\n标题：为什么达美航空客机发动机爆炸？真相是什么？\n风格要求：新闻播报风格，专业背景，简洁画面\n平台：抖音\n内容概述：【画面：新闻片段/飞机引擎冒烟素材 + 惊讶表情包】\n\n（语速轻快，带点调侃）\n哎哟喂，各位老铁，咱们平时坐飞机那是“冲上云霄”，达美航空这两天直接给整成了“速度与激情”现场版！\n\n【画面：展示引擎受损图片（如有），或用特效模拟“爆炸”画面】\n这达美航空的一架客机，刚起飞没多久，发动机就在空中给大家表演了个“原地开花”。轰的一声，不仅帽子飞了，连发动机外壳都直接“离家出走”了！\n\n【画面：切回博主...",
+    "output_dir": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_153408_38dbd6",
+    "config_file": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_153408_38dbd6\\project.json",
+    "estimated_time": "49分钟",
+    "video_generation": null,
+    "duration": 10,
+    "provider_options": [
+      {
+        "name": "豆包视频",
+        "description": "火山引擎AI视频生成，支持中文",
+        "pricing": "按秒计费",
+        "setup": "设置 DOUBAO_VIDEO_API_KEY"
+      },
+      {
+        "name": "MiniMax",
+        "description": "国产AI视频生成，支持中文提示词",
+        "pricing": "按秒计费",
+        "setup": "设置 MINIMAX_API_KEY"
+      },
+      {
+        "name": "可灵",
+        "description": "快手旗下，效果优秀",
+        "pricing": "按次计费",
+        "setup": "设置 KLING_API_KEY"
+      },
+      {
+        "name": "Runway",
+        "description": "国际顶级AI视频生成",
+        "pricing": "按秒计费",
+        "setup": "设置 RUNWAY_API_KEY"
+      }
+    ]
+  },
+  "publish_config": {
+    "platform": "抖音",
+    "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+    "description": "【画面：新闻片段/飞机引擎冒烟素材 + 惊讶表情包】\n\n（语速轻快，带点调侃）\n哎哟喂，各位老铁，咱们平时坐飞机那是“冲上云霄”，达美航空这两天直接给整成了“速度与激情”现场版！\n\n【画面：展示引擎受损图片（如有），或用特效模拟“爆炸”画面】\n这达美航空的一架客机，刚起飞没多久，发动机就在空中给大家表演了个“原地开花”。轰的一声，不仅帽子飞了，连发动机外壳都直接“离家出走”了！\n\n【画面：切回博主",
+    "hashtags": [],
+    "best_publish_times": [
+      "12:00-13:00",
+      "18:00-20:00",
+      "22:00-23:00"
+    ],
+    "checklist": [
+      {
+        "item": "检查视频清晰度",
+        "done": false
+      },
+      {
+        "item": "确认字幕无误",
+        "done": false
+      },
+      {
+        "item": "添加话题标签",
+        "done": false
+      },
+      {
+        "item": "设置封面图",
+        "done": false
+      },
+      {
+        "item": "填写视频描述",
+        "done": false
+      },
+      {
+        "item": "选择发布时间",
+        "done": false
+      },
+      {
+        "item": "设置互动引导",
+        "done": false
+      }
+    ],
+    "interactions": {
+      "enable_comment": true,
+      "enable_danmu": false,
+      "enable_share": true,
+      "auto_reply": "感谢观看，更多内容请关注！"
+    }
+  }
+}

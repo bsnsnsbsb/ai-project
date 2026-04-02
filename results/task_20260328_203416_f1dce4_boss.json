@@ -1,0 +1,89 @@
+{
+  "task_id": "task_20260328_203416_f1dce4",
+  "timestamp": "2026-03-28T20:34:19.464828",
+  "status": "completed",
+  "agents_executed": [
+    "hotbot",
+    "writer",
+    "editor"
+  ],
+  "results": {
+    "hotspots": {
+      "count": 0,
+      "top_3": [],
+      "trend_analysis": {
+        "summary": "暂无数据",
+        "trending_categories": [],
+        "platforms": []
+      }
+    },
+    "content": {
+      "recommended_title": "为什么为 AI技术最新突破 制作一个 抖音 短？真相是什么？",
+      "recommended_script_type": "快节奏解说",
+      "titles_count": 6,
+      "scripts_count": 3,
+      "best_script": "今天给大家分享一个超实用的技巧！\n\n这个方法我已经用了很久，效果真的很好。\n\n觉得有用的话记得点赞收藏哦！",
+      "hashtags": [
+        "#热门",
+        "#推荐",
+        "#热门"
+      ]
+    },
+    "video": {
+      "video_type": "解说类",
+      "platform": "抖音",
+      "estimated_duration": "17-32秒",
+      "scene_count": 5,
+      "materials_count": 11,
+      "publish_config": {
+        "platform": "抖音",
+        "title": "为什么为 AI技术最新突破 制作一个 抖音 短？真相是什么？",
+        "description": "今天给大家分享一个超实用的技巧！\n\n这个方法我已经用了很久，效果真的很好。\n\n觉得有用的话记得点赞收藏哦！",
+        "hashtags": [],
+        "best_publish_times": [
+          "12:00-13:00",
+          "18:00-20:00",
+          "22:00-23:00"
+        ],
+        "checklist": [
+          {
+            "item": "检查视频清晰度",
+            "done": false
+          },
+          {
+            "item": "确认字幕无误",
+            "done": false
+          },
+          {
+            "item": "添加话题标签",
+            "done": false
+          },
+          {
+            "item": "设置封面图",
+            "done": false
+          },
+          {
+            "item": "填写视频描述",
+            "done": false
+          },
+          {
+            "item": "选择发布时间",
+            "done": false
+          },
+          {
+            "item": "设置互动引导",
+            "done": false
+          }
+        ],
+        "interactions": {
+          "enable_comment": true,
+          "enable_danmu": false,
+          "enable_share": true,
+          "auto_reply": "感谢观看，更多内容请关注！"
+        }
+      },
+      "output_path": "videos/task_20260328_203416_f1dce4/output.mp4"
+    }
+  },
+  "report": "==================================================\n【任务执行报告】\n任务ID: task_20260328_203416_f1dce4\n执行时间: 2026-03-28T20:34:19.464828\n执行状态: completed\n\n【热点挖掘】共发现 0 个热点\n\n【文案创作】生成 6 个标题, 3 个脚本\n推荐标题: 为什么为 AI技术最新突破 制作一个 抖音 短？真相是什么？\n推荐脚本类型: 快节奏解说\n\n【视频方案】类型: 解说类, 平台: 抖音\n预估时长: 17-32秒\n分镜数: 5, 素材数: 11\n\n==================================================\n任务执行完毕，可以开始发布视频！"
+}

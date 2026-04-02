@@ -1,0 +1,142 @@
+{
+  "task_id": "task_20260401_155004_72402b",
+  "timestamp": "2026-04-01T15:55:37.144615",
+  "status": "completed",
+  "agents_executed": [
+    "hotbot",
+    "writer",
+    "editor"
+  ],
+  "results": {
+    "hotspots": {
+      "count": 5,
+      "top_3": [
+        {
+          "rank": 1,
+          "title": "达美航空客机发动机爆炸",
+          "platform": "抖音",
+          "category": "综合",
+          "potential_score": 98.9,
+          "hot_value": 8888888,
+          "trend": "stable",
+          "reason": "综合评分优秀",
+          "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+          "url": "https://s.weibo.com/weibo?q=达美航空客机发动机爆炸"
+        },
+        {
+          "rank": 2,
+          "title": "牛奶价格大降价",
+          "platform": "抖音",
+          "category": "综合",
+          "potential_score": 87.8,
+          "hot_value": 7777777,
+          "trend": "stable",
+          "reason": "综合评分优秀",
+          "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+          "url": "https://s.weibo.com/weibo?q=牛奶价格大降价"
+        },
+        {
+          "rank": 3,
+          "title": "高三男孩喀纳斯湖失踪",
+          "platform": "抖音",
+          "category": "综合",
+          "potential_score": 76.7,
+          "hot_value": 6666666,
+          "trend": "stable",
+          "reason": "综合评分良好",
+          "suggested_angle": "可以从个人视角、经验分享、观点表达角度切入",
+          "url": "https://s.weibo.com/weibo?q=高三男孩喀纳斯湖失踪"
+        }
+      ],
+      "trend_analysis": {
+        "summary": "共 5 个热点，0 个上升趋势",
+        "trending_categories": [
+          {
+            "category": "综合",
+            "count": 5
+          }
+        ],
+        "platforms": [
+          {
+            "platform": "抖音",
+            "count": 5
+          }
+        ],
+        "trend_distribution": {
+          "rising": 0,
+          "hot": 0,
+          "stable": 5,
+          "new": 0
+        }
+      }
+    },
+    "content": {
+      "recommended_title": "为什么达美航空客机发动机爆炸？真相是什么？",
+      "recommended_script_type": "快节奏解说",
+      "titles_count": 6,
+      "scripts_count": 3,
+      "best_script": "【画面：飞机起飞的帅气素材，突然切入一张搞笑的惊恐表情包或者模拟发动机冒烟的特效】\n\n【旁白】\n家人们，谁懂啊！本来想着攒钱坐个达美航空，去美丽国感受一下自由的空气，结果空气是呼吸到了，就是有点“费发动机”！\n\n【画面：展示新闻标题或模拟客舱内乘客趴窗户看的画面】\n\n【旁白】\n最近达美航空这趟航班，简直是给乘客整了个“沉浸式”4D体验。飞机刚起飞，发动机直接就在天上“自爆”了！听听这动静，不知道的还以为飞机后面挂了个二踢脚呢！\n\n【画面：插入一段电影《中国机长》紧张片段，然后突然切回博主淡定喝茶的脸】\n\n【旁白】\n乘客们当时就慌了：“空姐，这发动机是不要了吗？咋还甚至带冒烟的呢？”\n机长估计也是一脸懵：“坏了，我成新闻主角了！”\n\n【画面：展示飞机安全降落的新闻截图，配上“有惊无险”大字】\n\n【旁白】\n万幸啊，飞机最后安全返航了，没人受伤。但这心理阴影面积，估计得用圆周率来算了。\n\n【画面：博主对着镜头摊手、摇头】\n\n【旁白】\n只能说，这届乘客心理素质真强，这哪是坐飞机啊，这是在玩真人版“绝地求生”啊！下次坐飞机，我是不是得自己带个降落伞才时尚？\n\n【画面：结尾定格，引导点赞】\n\n【旁白】\n这运气，也是没谁了。觉得惊险的，点个赞再走呗！",
+      "hashtags": [
+        "#热门",
+        "#推荐",
+        "#热门"
+      ]
+    },
+    "video": {
+      "video_type": "解说类",
+      "platform": "抖音",
+      "estimated_duration": "175-190秒",
+      "scene_count": 14,
+      "materials_count": 12,
+      "publish_config": {
+        "platform": "抖音",
+        "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+        "description": "【画面：飞机起飞的帅气素材，突然切入一张搞笑的惊恐表情包或者模拟发动机冒烟的特效】\n\n【旁白】\n家人们，谁懂啊！本来想着攒钱坐个达美航空，去美丽国感受一下自由的空气，结果空气是呼吸到了，就是有点“费发动机”！\n\n【画面：展示新闻标题或模拟客舱内乘客趴窗户看的画面】\n\n【旁白】\n最近达美航空这趟航班，简直是给乘客整了个“沉浸式”4D体验。飞机刚起飞，发动机直接就在天上“自爆”了！听听这动静，不知道的",
+        "hashtags": [],
+        "best_publish_times": [
+          "12:00-13:00",
+          "18:00-20:00",
+          "22:00-23:00"
+        ],
+        "checklist": [
+          {
+            "item": "检查视频清晰度",
+            "done": false
+          },
+          {
+            "item": "确认字幕无误",
+            "done": false
+          },
+          {
+            "item": "添加话题标签",
+            "done": false
+          },
+          {
+            "item": "设置封面图",
+            "done": false
+          },
+          {
+            "item": "填写视频描述",
+            "done": false
+          },
+          {
+            "item": "选择发布时间",
+            "done": false
+          },
+          {
+            "item": "设置互动引导",
+            "done": false
+          }
+        ],
+        "interactions": {
+          "enable_comment": true,
+          "enable_danmu": false,
+          "enable_share": true,
+          "auto_reply": "感谢观看，更多内容请关注！"
+        }
+      },
+      "output_path": "videos/task_20260401_155004_72402b/output.mp4"
+    }
+  },
+  "report": "==================================================\n【任务执行报告】\n任务ID: task_20260401_155004_72402b\n执行时间: 2026-04-01T15:55:37.144615\n执行状态: completed\n\n【热点挖掘】共发现 5 个热点\n推荐选题:\n  1. 达美航空客机发动机爆炸 (潜力分: 98.9)\n  2. 牛奶价格大降价 (潜力分: 87.8)\n  3. 高三男孩喀纳斯湖失踪 (潜力分: 76.7)\n\n【文案创作】生成 6 个标题, 3 个脚本\n推荐标题: 为什么达美航空客机发动机爆炸？真相是什么？\n推荐脚本类型: 快节奏解说\n\n【视频方案】类型: 解说类, 平台: 抖音\n预估时长: 175-190秒\n分镜数: 14, 素材数: 12\n\n==================================================\n任务执行完毕，可以开始发布视频！"
+}

@@ -1,0 +1,390 @@
+{
+  "task_id": "task_20260401_201235_8ae38b",
+  "agent": "editor",
+  "timestamp": "2026-04-01T20:23:03.086561",
+  "status": "completed",
+  "video_type": "解说类",
+  "platform": "抖音",
+  "platform_spec": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "max_duration": 300,
+    "format": "MP4",
+    "max_size": "500MB",
+    "fps": 30
+  },
+  "video_plan": {
+    "task_id": "task_20260401_201235_8ae38b",
+    "title": "关于为 中国摩托车手超越外国选手 激情热血，这3点你必须知道",
+    "video_type": "解说类",
+    "platform": "抖音",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "estimated_duration": "108-123秒",
+    "format": "MP4",
+    "fps": 30,
+    "elements": [
+      "背景音乐",
+      "字幕",
+      "转场特效",
+      "封面图",
+      "配音"
+    ],
+    "difficulty": "简单",
+    "estimated_edit_time": "20-30分钟",
+    "output_path": "videos/task_20260401_201235_8ae38b/output.mp4"
+  },
+  "storyboard": [
+    {
+      "scene_number": 0,
+      "start_time": 0,
+      "end_time": 3,
+      "duration": 3,
+      "narration": "",
+      "visual_suggestion": "标题动画/封面展示",
+      "elements": [
+        "标题动画",
+        "背景音乐淡入"
+      ],
+      "notes": "开场钩子，吸引注意力"
+    },
+    {
+      "scene_number": 1,
+      "start_time": 3,
+      "end_time": 16,
+      "duration": 13,
+      "narration": "（开头：镜头特写赛车仪表盘，背景音是引擎轰鸣声，突然切到主播一脸“震惊”的表情）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 2,
+      "start_time": 16,
+      "end_time": 26,
+      "duration": 10,
+      "narration": "主播：家人们，破案了！我终于知道为什么咱们中国车手这么快了！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 3,
+      "start_time": 26,
+      "end_time": 38,
+      "duration": 12,
+      "narration": "（画面切换：比赛精彩瞬间，中国车手在弯道处极其丝滑地超车，外国选手反应不及）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 4,
+      "start_time": 38,
+      "end_time": 46,
+      "duration": 8,
+      "narration": "主播：你看这个弯道，这哪是超车啊？这分明是开挂了啊！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "疑问特效/问号动画",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 5,
+      "start_time": 46,
+      "end_time": 56,
+      "duration": 10,
+      "narration": "（画面慢放：外国选手头盔里的眼神仿佛在说“他是怎么过去的？”）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "疑问特效/问号动画",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 6,
+      "start_time": 56,
+      "end_time": 67,
+      "duration": 11,
+      "narration": "主播：外国选手心想：“我是谁？我在哪？刚刚过去的是一道红色的闪电吗？”",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "疑问特效/问号动画",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 7,
+      "start_time": 67,
+      "end_time": 75,
+      "duration": 8,
+      "narration": "（画面切换：中国车手冲过终点，挥舞手势，全场欢呼）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 8,
+      "start_time": 75,
+      "end_time": 86,
+      "duration": 11,
+      "narration": "主播：以前咱们是“弯道超车”求发展，现在咱们是“直线加速”教做人！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 9,
+      "start_time": 86,
+      "end_time": 90,
+      "duration": 4,
+      "narration": "（结尾：主播对着镜头挑眉）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 10,
+      "start_time": 90,
+      "end_time": 98,
+      "duration": 8,
+      "narration": "主播：这就叫专业！这就叫排面！这就叫——中国速度！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 11,
+      "start_time": 98,
+      "end_time": 101,
+      "duration": 3,
+      "narration": "（音效：那咋了~）",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "字幕",
+        "转场特效",
+        "背景音乐"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 13,
+      "start_time": 101,
+      "end_time": 106,
+      "duration": 5,
+      "narration": "记得点赞关注哦！",
+      "visual_suggestion": "引导动画/二维码",
+      "elements": [
+        "结尾动画",
+        "引导关注",
+        "背景音乐淡出"
+      ],
+      "notes": "行动号召"
+    }
+  ],
+  "materials": [
+    {
+      "type": "视频素材",
+      "description": "主画面素材",
+      "source": "素材库/实拍/AI生成",
+      "status": "待准备",
+      "priority": "高"
+    },
+    {
+      "type": "背景音乐",
+      "description": "符合视频风格的BGM",
+      "source": "音乐库",
+      "status": "待选择",
+      "priority": "高"
+    },
+    {
+      "type": "字幕文件",
+      "description": "SRT字幕文件",
+      "source": "根据文案生成",
+      "status": "待制作",
+      "priority": "高"
+    },
+    {
+      "type": "封面图",
+      "description": "9:16比例封面",
+      "source": "设计制作",
+      "status": "待设计",
+      "priority": "高"
+    },
+    {
+      "type": "标题动画",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡入",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "转场特效",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "疑问特效/问号动画",
+      "description": "场景4使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "结尾动画",
+      "description": "场景13使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导关注",
+      "description": "场景13使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡出",
+      "description": "场景13使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    }
+  ],
+  "ai_video": {
+    "status": "configured",
+    "message": "视频项目已配置，等待生成",
+    "prompt": "视频类型：解说类\n标题：关于为 中国摩托车手超越外国选手 激情热血，这3点你必须知道\n风格要求：新闻播报风格，专业背景，简洁画面\n平台：抖音\n内容概述：（开头：镜头特写赛车仪表盘，背景音是引擎轰鸣声，突然切到主播一脸“震惊”的表情）\n\n主播：家人们，破案了！我终于知道为什么咱们中国车手这么快了！\n\n（画面切换：比赛精彩瞬间，中国车手在弯道处极其丝滑地超车，外国选手反应不及）\n\n主播：你看这个弯道，这哪是超车啊？这分明是开挂了啊！\n\n（画面慢放：外国选手头盔里的眼神仿佛在说“他是怎么过去的？”）\n\n主播：外国选手心想：“我是谁？我在哪？刚刚过去的是...",
+    "output_dir": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_201235_8ae38b",
+    "config_file": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_201235_8ae38b\\project.json",
+    "estimated_time": "32分钟",
+    "video_generation": {
+      "success": false,
+      "error": "视频生成超时",
+      "task_id": "cgt-20260401201301-bkkzg",
+      "hint": "请稍后在任务列表中查看结果"
+    },
+    "duration": 10,
+    "provider_options": [
+      {
+        "name": "豆包视频",
+        "description": "火山引擎AI视频生成，支持中文",
+        "pricing": "按秒计费",
+        "setup": "设置 DOUBAO_VIDEO_API_KEY"
+      },
+      {
+        "name": "MiniMax",
+        "description": "国产AI视频生成，支持中文提示词",
+        "pricing": "按秒计费",
+        "setup": "设置 MINIMAX_API_KEY"
+      },
+      {
+        "name": "可灵",
+        "description": "快手旗下，效果优秀",
+        "pricing": "按次计费",
+        "setup": "设置 KLING_API_KEY"
+      },
+      {
+        "name": "Runway",
+        "description": "国际顶级AI视频生成",
+        "pricing": "按秒计费",
+        "setup": "设置 RUNWAY_API_KEY"
+      }
+    ]
+  },
+  "publish_config": {
+    "platform": "抖音",
+    "title": "关于为 中国摩托车手超越外国选手 激情热血，这3点你必须知道",
+    "description": "（开头：镜头特写赛车仪表盘，背景音是引擎轰鸣声，突然切到主播一脸“震惊”的表情）\n\n主播：家人们，破案了！我终于知道为什么咱们中国车手这么快了！\n\n（画面切换：比赛精彩瞬间，中国车手在弯道处极其丝滑地超车，外国选手反应不及）\n\n主播：你看这个弯道，这哪是超车啊？这分明是开挂了啊！\n\n（画面慢放：外国选手头盔里的眼神仿佛在说“他是怎么过去的？”）\n\n主播：外国选手心想：“我是谁？我在哪？刚刚过去的是",
+    "hashtags": [],
+    "best_publish_times": [
+      "12:00-13:00",
+      "18:00-20:00",
+      "22:00-23:00"
+    ],
+    "checklist": [
+      {
+        "item": "检查视频清晰度",
+        "done": false
+      },
+      {
+        "item": "确认字幕无误",
+        "done": false
+      },
+      {
+        "item": "添加话题标签",
+        "done": false
+      },
+      {
+        "item": "设置封面图",
+        "done": false
+      },
+      {
+        "item": "填写视频描述",
+        "done": false
+      },
+      {
+        "item": "选择发布时间",
+        "done": false
+      },
+      {
+        "item": "设置互动引导",
+        "done": false
+      }
+    ],
+    "interactions": {
+      "enable_comment": true,
+      "enable_danmu": false,
+      "enable_share": true,
+      "auto_reply": "感谢观看，更多内容请关注！"
+    }
+  }
+}

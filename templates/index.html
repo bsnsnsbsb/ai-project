@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>短视频运营中心</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/socket.io-client@4.5.4/dist/socket.io.min.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=202604012200">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="bi bi-camera-reels-fill"></i>
+                <span>短视频运营中心</span>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-page="dashboard">
+                    <i class="bi bi-grid-1x2-fill"></i>
+                    <span>数据看板</span>
+                </a>
+                <a href="#" class="nav-item" data-page="hotspots">
+                    <i class="bi bi-fire"></i>
+                    <span>热点中心</span>
+                </a>
+                <a href="#" class="nav-item" data-page="create">
+                    <i class="bi bi-pencil-square"></i>
+                    <span>内容创作</span>
+                </a>
+                <a href="#" class="nav-item" data-page="accounts">
+                    <i class="bi bi-people-fill"></i>
+                    <span>账号管理</span>
+                </a>
+                <a href="#" class="nav-item" data-page="history">
+                    <i class="bi bi-clock-history"></i>
+                    <span>历史记录</span>
+                </a>
+                <a href="#" class="nav-item" data-page="settings">
+                    <i class="bi bi-gear-fill"></i>
+                    <span>系统设置</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="ai-status">
+                    <span class="status-dot"></span>
+                    <span>AI 服务: <strong id="ai-provider">DeepSeek</strong></span>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 顶部栏 -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="btn btn-link d-lg-none" id="sidebar-toggle">
+                        <i class="bi bi-list"></i>
+                    </button>
+                    <h4 id="page-title">数据看板</h4>
+                </div>
+                <div class="topbar-right">
+                    <div class="account-switcher dropdown">
+                        <button class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown">
+                            <i class="bi bi-person-circle"></i>
+                            <span id="current-account">选择账号</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end" id="account-list">
+                            <!-- 动态加载 -->
+                        </ul>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- 页面容器 -->
+            <div class="page-container">
+                <!-- 数据看板页面 -->
+                <div id="page-dashboard" class="page active">
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-icon bg-primary"><i class="bi bi-play-circle-fill"></i></div>
+                                <div class="stat-info">
+                                    <h6>总视频数</h6>
+                                    <h3 id="stat-videos">0</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-icon bg-success"><i class="bi bi-eye-fill"></i></div>
+                                <div class="stat-info">
+                                    <h6>总播放量</h6>
+                                    <h3 id="stat-views">0</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-icon bg-warning"><i class="bi bi-heart-fill"></i></div>
+                                <div class="stat-info">
+                                    <h6>总点赞数</h6>
+                                    <h3 id="stat-likes">0</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="stat-card">
+                                <div class="stat-icon bg-info"><i class="bi bi-lightning-fill"></i></div>
+                                <div class="stat-info">
+                                    <h6>今日热点</h6>
+                                    <h3 id="stat-hotspots">0</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-8">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5><i class="bi bi-graph-up"></i> 近7天数据趋势</h5>
+                                </div>
+                                <div class="card-body">
+                                    <canvas id="trend-chart" height="300"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-header d-flex justify-content-between align-items-center">
+                                    <h5><i class="bi bi-fire"></i> 实时热搜</h5>
+                                    <button class="btn btn-sm btn-outline-light" onclick="refreshHotspots()">
+                                        <i class="bi bi-arrow-clockwise"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body p-0">
+                                    <ul class="hotspot-list" id="hotspot-preview">
+                                        <!-- 动态加载 -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 热点中心页面 -->
+                <div id="page-hotspots" class="page">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <h5><i class="bi bi-fire"></i> 全网热点</h5>
+                            <div>
+                                <select class="form-select form-select-sm d-inline-block w-auto me-2" id="platform-filter">
+                                    <option value="">全部平台</option>
+                                    <option value="百度">百度</option>
+                                    <option value="微博">微博</option>
+                                    <option value="B站">B站</option>
+                                    <option value="知乎">知乎</option>
+                                    <option value="抖音">抖音</option>
+                                </select>
+                                <button class="btn btn-primary btn-sm" onclick="refreshHotspots()">
+                                    <i class="bi bi-arrow-clockwise"></i> 刷新
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th width="60">排名</th>
+                                            <th>标题</th>
+                                            <th width="100">平台</th>
+                                            <th width="100">热度</th>
+                                            <th width="80">趋势</th>
+                                            <th width="120">操作</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="hotspot-table">
+                                        <!-- 动态加载 -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 内容创作页面 -->
+                <div id="page-create" class="page">
+                    <div class="row g-4">
+                        <div class="col-lg-8">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5><i class="bi bi-magic"></i> AI 内容创作</h5>
+                                </div>
+                                <div class="card-body">
+                                    <form id="create-form">
+                                        <div class="mb-4">
+                                            <label class="form-label">创作主题</label>
+                                            <input type="text" class="form-control form-control-lg" id="topic-input" placeholder="输入主题或选择热点...">
+                                        </div>
+                                        <div class="row g-3 mb-4">
+                                            <div class="col-md-4">
+                                                <label class="form-label">目标平台</label>
+                                                <select class="form-select" id="platform-select">
+                                                    <option value="抖音">🎵 抖音</option>
+                                                    <option value="快手">⚡ 快手</option>
+                                                    <option value="B站">📺 B站</option>
+                                                    <option value="小红书">📕 小红书</option>
+                                                    <option value="微博">📱 微博</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label class="form-label">内容风格</label>
+                                                <select class="form-select" id="style-select">
+                                                    <option value="轻松幽默">😄 轻松幽默</option>
+                                                    <option value="专业严谨">📘 专业严谨</option>
+                                                    <option value="情感共鸣">💝 情感共鸣</option>
+                                                    <option value="悬念引导">🔮 悬念引导</option>
+                                                    <option value="恐怖悬疑">👻 恐怖悬疑</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label class="form-label">内容长度</label>
+                                                <select class="form-select" id="length-select">
+                                                    <option value="短">⏱️ 短（15秒）</option>
+                                                    <option value="中等" selected>⏱️ 中等（30-60秒）</option>
+                                                    <option value="长">⏱️ 长（1-3分钟）</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="mb-4">
+                                            <label class="form-label">附加要求（可选）</label>
+                                            <textarea class="form-control" id="extra-requirements" rows="2" placeholder="其他特殊要求..."></textarea>
+                                        </div>
+                                        <div class="d-flex gap-3">
+                                            <button type="submit" class="btn btn-primary btn-lg">
+                                                <i class="bi bi-magic"></i> 生成文案
+                                            </button>
+                                            <button type="button" class="btn btn-outline-light btn-lg" id="generate-titles-btn">
+                                                <i class="bi bi-list-ol"></i> 生成标题备选
+                                            </button>
+                                        </div>
+                                    </form>
+                                    
+                                    <div id="create-result" class="mt-4" style="display:none;">
+                                        <hr>
+                                        <h5>✨ 生成结果</h5>
+                                        <div id="result-content"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5><i class="bi bi-lightning-fill"></i> 快速选题</h5>
+                                </div>
+                                <div class="card-body p-0">
+                                    <ul class="topic-list" id="quick-topics">
+                                        <!-- 热点快速选择 -->
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="card mt-3">
+                                <div class="card-header">
+                                    <h5><i class="bi bi-clock-history"></i> 最近创作</h5>
+                                </div>
+                                <div class="card-body p-0">
+                                    <ul class="history-list" id="recent-creations">
+                                        <!-- 最近创作记录 -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 账号管理页面 -->
+                <div id="page-accounts" class="page">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between">
+                            <h5><i class="bi bi-people-fill"></i> 账号管理</h5>
+                            <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#account-modal">
+                                <i class="bi bi-plus-lg"></i> 添加账号
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-4" id="accounts-grid">
+                                <!-- 动态加载账号卡片 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 历史记录页面 -->
+                <div id="page-history" class="page">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5><i class="bi bi-clock-history"></i> 历史任务</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th>任务ID</th>
+                                            <th>指令</th>
+                                            <th>状态</th>
+                                            <th>创建时间</th>
+                                            <th>操作</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="history-table">
+                                        <!-- 动态加载 -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 设置页面 -->
+                <div id="page-settings" class="page">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5><i class="bi bi-robot"></i> AI 服务配置</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div id="ai-providers-list" class="mb-4">
+                                        <!-- 动态加载提供商列表 -->
+                                        <div class="text-muted text-center py-3">加载中...</div>
+                                    </div>
+                                    <div class="alert alert-info" style="font-size:13px;">
+                                        <i class="bi bi-info-circle"></i>
+                                        API Key 请在服务器的 <code>.env</code> 文件中配置，重启服务后生效。
+                                        <br>参考 <code>.env.example</code> 文件中的说明。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5><i class="bi bi-sliders"></i> 系统偏好</h5>
+                                </div>
+                                <div class="card-body">
+                                    <form id="prefs-form">
+                                        <div class="mb-4">
+                                            <label class="form-label">默认平台</label>
+                                            <select class="form-select" id="default-platform">
+                                                <option value="抖音">🎵 抖音</option>
+                                                <option value="快手">⚡ 快手</option>
+                                                <option value="B站">📺 B站</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-4">
+                                            <label class="form-label">默认风格</label>
+                                            <select class="form-select" id="default-style">
+                                                <option value="轻松幽默">😄 轻松幽默</option>
+                                                <option value="专业严谨">📘 专业严谨</option>
+                                            </select>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">
+                                            <i class="bi bi-check-lg"></i> 保存偏好
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- 账号模态框 -->
+    <div class="modal fade" id="account-modal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-plus-circle"></i> 添加账号</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="account-form">
+                        <div class="mb-3">
+                            <label class="form-label">账号名称</label>
+                            <input type="text" class="form-control" name="name" required placeholder="输入账号名称">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">平台</label>
+                            <select class="form-select" name="platform" required>
+                                <option value="抖音">🎵 抖音</option>
+                                <option value="快手">⚡ 快手</option>
+                                <option value="B站">📺 B站</option>
+                                <option value="小红书">📕 小红书</option>
+                                <option value="微博">📱 微博</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">粉丝数</label>
+                            <input type="number" class="form-control" name="followers" value="0" placeholder="0">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">简介</label>
+                            <textarea class="form-control" name="description" rows="2" placeholder="账号简介..."></textarea>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="is_default" id="is_default">
+                            <label class="form-check-label" for="is_default">设为默认账号</label>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary" onclick="saveAccount()">
+                        <i class="bi bi-check-lg"></i> 保存
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Toast 提示 -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="toast" class="toast" role="alert">
+            <div class="toast-header">
+                <i class="bi bi-bell me-2"></i>
+                <strong class="me-auto" id="toast-title">提示</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body" id="toast-body"></div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=202604012130"></script>
+</body>
+</html>

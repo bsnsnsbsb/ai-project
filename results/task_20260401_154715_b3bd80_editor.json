@@ -1,0 +1,256 @@
+{
+  "task_id": "task_20260401_154715_b3bd80",
+  "agent": "editor",
+  "timestamp": "2026-04-01T15:52:54.916414",
+  "status": "completed",
+  "video_type": "解说类",
+  "platform": "抖音",
+  "platform_spec": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "max_duration": 300,
+    "format": "MP4",
+    "max_size": "500MB",
+    "fps": 30
+  },
+  "video_plan": {
+    "task_id": "task_20260401_154715_b3bd80",
+    "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+    "video_type": "解说类",
+    "platform": "抖音",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "estimated_duration": "180-195秒",
+    "format": "MP4",
+    "fps": 30,
+    "elements": [
+      "背景音乐",
+      "字幕",
+      "转场特效",
+      "封面图",
+      "配音"
+    ],
+    "difficulty": "简单",
+    "estimated_edit_time": "28-38分钟",
+    "output_path": "videos/task_20260401_154715_b3bd80/output.mp4"
+  },
+  "storyboard": [
+    {
+      "scene_number": 0,
+      "start_time": 0,
+      "end_time": 3,
+      "duration": 3,
+      "narration": "",
+      "visual_suggestion": "标题动画/封面展示",
+      "elements": [
+        "标题动画",
+        "背景音乐淡入"
+      ],
+      "notes": "开场钩子，吸引注意力"
+    },
+    {
+      "scene_number": 1,
+      "start_time": 3,
+      "end_time": 210,
+      "duration": 207,
+      "narration": "```json\n{\n  \"title\": \"达美航空“喷火”特效太硬核，这票价真值了！\",\n  \"script\": \"【画面：飞机窗外蓝天白云，突然切换新闻画面或特效图，配上夸张的音效】\\n\\n【旁白】\\家人们，谁懂啊！本来想坐个达美航空去度个假，结果好家伙，直接给我整了个“私人喷火龙”体验卡！\\n\\n【画面：展示飞机发动机示意图或搞笑表情包，标注“突突突”】\\n\\n【旁白】\\刚起飞还在想，这发动机声音怎么跟家里快报废的拖拉机一样？下一秒，“轰”的一声！我就知道，这趟航班不简单。\\n\\n【画面：模拟乘客震惊脸，或者电影里超级英雄起飞的画面】\\n\\n【旁白】\\别的飞机是靠风力滑翔，咱们这是靠“爆炸”推力，主打一个硬核！空乘小姐姐还在发花生米，我都在想是不是该先把遗嘱写了。\\n\\n【画面：飞机安全降落，乘客鼓掌的新闻片段】\\n\\n【旁白】\\万幸万幸，最后平安落地了。不得不说，机长心理素质是真强，硬是把这“空中炸弹”开成了“安全着陆示范课”。\\n\\n【画面：博主摊手，一脸无奈又好笑】\\n\\n【旁白】\\这波操作，达美你是懂浪漫的，送我上天堂又拉我回人间。下次坐飞机，我是不是得先拜拜关二爷？\\n\\n【结尾】\\关注我，带你看更多“惊心动魄”的旅行奇遇！\",\n  \"tags\": [\"达美航空\", \"飞机发动机爆炸\", \"硬核旅行\", \"搞笑\", \"美国新闻\"],\n  \"duration_estimate\": \"35-45秒\"\n}\n```",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "疑问特效/问号动画",
+        "引导动画",
+        "字幕",
+        "背景音乐",
+        "转场特效"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 3,
+      "start_time": 210,
+      "end_time": 215,
+      "duration": 5,
+      "narration": "记得点赞关注哦！",
+      "visual_suggestion": "引导动画/二维码",
+      "elements": [
+        "结尾动画",
+        "引导关注",
+        "背景音乐淡出"
+      ],
+      "notes": "行动号召"
+    }
+  ],
+  "materials": [
+    {
+      "type": "视频素材",
+      "description": "主画面素材",
+      "source": "素材库/实拍/AI生成",
+      "status": "待准备",
+      "priority": "高"
+    },
+    {
+      "type": "背景音乐",
+      "description": "符合视频风格的BGM",
+      "source": "音乐库",
+      "status": "待选择",
+      "priority": "高"
+    },
+    {
+      "type": "字幕文件",
+      "description": "SRT字幕文件",
+      "source": "根据文案生成",
+      "status": "待制作",
+      "priority": "高"
+    },
+    {
+      "type": "封面图",
+      "description": "9:16比例封面",
+      "source": "设计制作",
+      "status": "待设计",
+      "priority": "高"
+    },
+    {
+      "type": "标题动画",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡入",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "疑问特效/问号动画",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导动画",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "转场特效",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "结尾动画",
+      "description": "场景3使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导关注",
+      "description": "场景3使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡出",
+      "description": "场景3使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    }
+  ],
+  "ai_video": {
+    "status": "configured",
+    "message": "视频项目已配置，等待生成",
+    "prompt": "视频类型：解说类\n标题：为什么达美航空客机发动机爆炸？真相是什么？\n风格要求：新闻播报风格，专业背景，简洁画面\n平台：抖音\n内容概述：```json\n{\n  \"title\": \"达美航空“喷火”特效太硬核，这票价真值了！\",\n  \"script\": \"【画面：飞机窗外蓝天白云，突然切换新闻画面或特效图，配上夸张的音效】\\n\\n【旁白】\\家人们，谁懂啊！本来想坐个达美航空去度个假，结果好家伙，直接给我整了个“私人喷火龙”体验卡！\\n\\n【画面：展示飞机发动机示意图或搞笑表情包，标注“突突突”】\\n\\n【旁白】\\刚起飞还在想，这发动...",
+    "output_dir": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_154715_b3bd80",
+    "config_file": "D:\\openclaw\\shortvideo-system\\videos\\task_20260401_154715_b3bd80\\project.json",
+    "estimated_time": "62分钟",
+    "video_generation": {
+      "success": false,
+      "error": "视频生成超时",
+      "task_id": "cgt-20260401154749-bwxdh",
+      "hint": "请稍后在任务列表中查看结果"
+    },
+    "duration": 10,
+    "provider_options": [
+      {
+        "name": "豆包视频",
+        "description": "火山引擎AI视频生成，支持中文",
+        "pricing": "按秒计费",
+        "setup": "设置 DOUBAO_VIDEO_API_KEY"
+      },
+      {
+        "name": "MiniMax",
+        "description": "国产AI视频生成，支持中文提示词",
+        "pricing": "按秒计费",
+        "setup": "设置 MINIMAX_API_KEY"
+      },
+      {
+        "name": "可灵",
+        "description": "快手旗下，效果优秀",
+        "pricing": "按次计费",
+        "setup": "设置 KLING_API_KEY"
+      },
+      {
+        "name": "Runway",
+        "description": "国际顶级AI视频生成",
+        "pricing": "按秒计费",
+        "setup": "设置 RUNWAY_API_KEY"
+      }
+    ]
+  },
+  "publish_config": {
+    "platform": "抖音",
+    "title": "为什么达美航空客机发动机爆炸？真相是什么？",
+    "description": "```json\n{\n  \"title\": \"达美航空“喷火”特效太硬核，这票价真值了！\",\n  \"script\": \"【画面：飞机窗外蓝天白云，突然切换新闻画面或特效图，配上夸张的音效】\\n\\n【旁白】\\家人们，谁懂啊！本来想坐个达美航空去度个假，结果好家伙，直接给我整了个“私人喷火龙”体验卡！\\n\\n【画面：展示飞机发动机示意图或搞笑表情包，标注“突突突”】\\n\\n【旁白】\\刚起飞还在想，这发动",
+    "hashtags": [],
+    "best_publish_times": [
+      "12:00-13:00",
+      "18:00-20:00",
+      "22:00-23:00"
+    ],
+    "checklist": [
+      {
+        "item": "检查视频清晰度",
+        "done": false
+      },
+      {
+        "item": "确认字幕无误",
+        "done": false
+      },
+      {
+        "item": "添加话题标签",
+        "done": false
+      },
+      {
+        "item": "设置封面图",
+        "done": false
+      },
+      {
+        "item": "填写视频描述",
+        "done": false
+      },
+      {
+        "item": "选择发布时间",
+        "done": false
+      },
+      {
+        "item": "设置互动引导",
+        "done": false
+      }
+    ],
+    "interactions": {
+      "enable_comment": true,
+      "enable_danmu": false,
+      "enable_share": true,
+      "auto_reply": "感谢观看，更多内容请关注！"
+    }
+  }
+}

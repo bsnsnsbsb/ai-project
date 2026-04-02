@@ -1,0 +1,79 @@
+{
+  "task_id": "task_20260401_195450_3a1b52",
+  "timestamp": "2026-04-01T20:05:08.610540",
+  "status": "completed",
+  "agents_executed": [
+    "writer",
+    "editor"
+  ],
+  "results": {
+    "content": {
+      "recommended_title": "为什么为 我要中国摩托车车手驾驶摩托超越其它外？真相是什么？",
+      "recommended_script_type": "快节奏解说",
+      "titles_count": 6,
+      "scripts_count": 3,
+      "best_script": "解说：前面的外国选手还在努力赶路，咱们中国车手心想：这风噪有点大，我得去前面看看是谁在挡路！\n画面：车手压弯加速，一气呵成完成超越。\n解说：这一刻，不是超车，是“中国速度”在教做人！这就叫——专治各种不服！",
+      "hashtags": [
+        "#热门",
+        "#推荐",
+        "#热门"
+      ]
+    },
+    "video": {
+      "video_type": "解说类",
+      "platform": "抖音",
+      "estimated_duration": "34-49秒",
+      "scene_count": 3,
+      "materials_count": 10,
+      "publish_config": {
+        "platform": "抖音",
+        "title": "为什么为 我要中国摩托车车手驾驶摩托超越其它外？真相是什么？",
+        "description": "解说：前面的外国选手还在努力赶路，咱们中国车手心想：这风噪有点大，我得去前面看看是谁在挡路！\n画面：车手压弯加速，一气呵成完成超越。\n解说：这一刻，不是超车，是“中国速度”在教做人！这就叫——专治各种不服！",
+        "hashtags": [],
+        "best_publish_times": [
+          "12:00-13:00",
+          "18:00-20:00",
+          "22:00-23:00"
+        ],
+        "checklist": [
+          {
+            "item": "检查视频清晰度",
+            "done": false
+          },
+          {
+            "item": "确认字幕无误",
+            "done": false
+          },
+          {
+            "item": "添加话题标签",
+            "done": false
+          },
+          {
+            "item": "设置封面图",
+            "done": false
+          },
+          {
+            "item": "填写视频描述",
+            "done": false
+          },
+          {
+            "item": "选择发布时间",
+            "done": false
+          },
+          {
+            "item": "设置互动引导",
+            "done": false
+          }
+        ],
+        "interactions": {
+          "enable_comment": true,
+          "enable_danmu": false,
+          "enable_share": true,
+          "auto_reply": "感谢观看，更多内容请关注！"
+        }
+      },
+      "output_path": "videos/task_20260401_195450_3a1b52/output.mp4"
+    }
+  },
+  "report": "==================================================\n【任务执行报告】\n任务ID: task_20260401_195450_3a1b52\n执行时间: 2026-04-01T20:05:08.610540\n执行状态: completed\n\n【文案创作】生成 6 个标题, 3 个脚本\n推荐标题: 为什么为 我要中国摩托车车手驾驶摩托超越其它外？真相是什么？\n推荐脚本类型: 快节奏解说\n\n【视频方案】类型: 解说类, 平台: 抖音\n预估时长: 34-49秒\n分镜数: 3, 素材数: 10\n\n==================================================\n任务执行完毕，可以开始发布视频！"
+}

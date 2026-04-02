@@ -1,0 +1,261 @@
+{
+  "task_id": "task_20260328_203300_dbc590",
+  "agent": "editor",
+  "timestamp": "2026-03-28T20:33:01.341177",
+  "status": "completed",
+  "video_type": "解说类",
+  "platform": "抖音",
+  "platform_spec": {
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "max_duration": 300,
+    "format": "MP4",
+    "max_size": "500MB",
+    "fps": 30
+  },
+  "video_plan": {
+    "task_id": "task_20260328_203300_dbc590",
+    "title": "为什么为 AI?????? 制作一个 ?? 短？真相是什么？",
+    "video_type": "解说类",
+    "platform": "抖音",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "estimated_duration": "17-32秒",
+    "format": "MP4",
+    "fps": 30,
+    "elements": [
+      "背景音乐",
+      "字幕",
+      "转场特效",
+      "封面图",
+      "配音"
+    ],
+    "difficulty": "简单",
+    "estimated_edit_time": "11-21分钟",
+    "output_path": "videos/task_20260328_203300_dbc590/output.mp4"
+  },
+  "storyboard": [
+    {
+      "scene_number": 0,
+      "start_time": 0,
+      "end_time": 3,
+      "duration": 3,
+      "narration": "",
+      "visual_suggestion": "标题动画/封面展示",
+      "elements": [
+        "标题动画",
+        "背景音乐淡入"
+      ],
+      "notes": "开场钩子，吸引注意力"
+    },
+    {
+      "scene_number": 1,
+      "start_time": 3,
+      "end_time": 8,
+      "duration": 5,
+      "narration": "今天给大家分享一个超实用的技巧！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 2,
+      "start_time": 8,
+      "end_time": 14,
+      "duration": 6,
+      "narration": "这个方法我已经用了很久，效果真的很好。",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 3,
+      "start_time": 14,
+      "end_time": 18,
+      "duration": 4,
+      "narration": "觉得有用的话记得点赞收藏哦！",
+      "visual_suggestion": "相关素材画面/图文混排/动画演示",
+      "elements": [
+        "转场特效",
+        "引导动画",
+        "背景音乐",
+        "字幕"
+      ],
+      "notes": ""
+    },
+    {
+      "scene_number": 5,
+      "start_time": 18,
+      "end_time": 23,
+      "duration": 5,
+      "narration": "记得点赞关注哦！",
+      "visual_suggestion": "引导动画/二维码",
+      "elements": [
+        "结尾动画",
+        "引导关注",
+        "背景音乐淡出"
+      ],
+      "notes": "行动号召"
+    }
+  ],
+  "materials": [
+    {
+      "type": "视频素材",
+      "description": "主画面素材",
+      "source": "素材库/实拍/AI生成",
+      "status": "待准备",
+      "priority": "高"
+    },
+    {
+      "type": "背景音乐",
+      "description": "符合视频风格的BGM",
+      "source": "音乐库",
+      "status": "待选择",
+      "priority": "高"
+    },
+    {
+      "type": "字幕文件",
+      "description": "SRT字幕文件",
+      "source": "根据文案生成",
+      "status": "待制作",
+      "priority": "高"
+    },
+    {
+      "type": "封面图",
+      "description": "9:16比例封面",
+      "source": "设计制作",
+      "status": "待设计",
+      "priority": "高"
+    },
+    {
+      "type": "标题动画",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡入",
+      "description": "场景0使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "转场特效",
+      "description": "场景1使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导动画",
+      "description": "场景3使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "结尾动画",
+      "description": "场景5使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "引导关注",
+      "description": "场景5使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    },
+    {
+      "type": "背景音乐淡出",
+      "description": "场景5使用",
+      "source": "特效库/素材库",
+      "status": "待选择",
+      "priority": "中"
+    }
+  ],
+  "ai_video": {
+    "status": "configured",
+    "message": "视频项目已配置，等待生成",
+    "output_dir": "D:\\openclaw\\shortvideo-system\\videos\\task_20260328_203300_dbc590",
+    "config_file": "D:\\openclaw\\shortvideo-system\\videos\\task_20260328_203300_dbc590\\project.json",
+    "preview_url": null,
+    "download_url": null,
+    "estimated_time": "5分钟",
+    "provider_options": [
+      {
+        "name": "Runway",
+        "description": "高质量AI视频生成",
+        "pricing": "按秒计费"
+      },
+      {
+        "name": "Pika",
+        "description": "快速生成",
+        "pricing": "按次计费"
+      },
+      {
+        "name": "可灵",
+        "description": "国产方案",
+        "pricing": "按秒计费"
+      }
+    ]
+  },
+  "publish_config": {
+    "platform": "抖音",
+    "title": "为什么为 AI?????? 制作一个 ?? 短？真相是什么？",
+    "description": "今天给大家分享一个超实用的技巧！\n\n这个方法我已经用了很久，效果真的很好。\n\n觉得有用的话记得点赞收藏哦！",
+    "hashtags": [],
+    "best_publish_times": [
+      "12:00-13:00",
+      "18:00-20:00",
+      "22:00-23:00"
+    ],
+    "checklist": [
+      {
+        "item": "检查视频清晰度",
+        "done": false
+      },
+      {
+        "item": "确认字幕无误",
+        "done": false
+      },
+      {
+        "item": "添加话题标签",
+        "done": false
+      },
+      {
+        "item": "设置封面图",
+        "done": false
+      },
+      {
+        "item": "填写视频描述",
+        "done": false
+      },
+      {
+        "item": "选择发布时间",
+        "done": false
+      },
+      {
+        "item": "设置互动引导",
+        "done": false
+      }
+    ],
+    "interactions": {
+      "enable_comment": true,
+      "enable_danmu": false,
+      "enable_share": true,
+      "auto_reply": "感谢观看，更多内容请关注！"
+    }
+  }
+}
